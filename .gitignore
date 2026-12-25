@@ -1,0 +1,11 @@
+# Environment
+venv/
+.env
+*.env.local
+
+# Logs
+logs/
+
+#Local files
+.cache/
+.vscode/
